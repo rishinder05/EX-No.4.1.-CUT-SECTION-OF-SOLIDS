@@ -1,5 +1,5 @@
 # EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:
+## DATE:04.12.2026
 
 ## AIM
 To create the solid model from given drawing and section the solid model
@@ -11,38 +11,32 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. Start a new sketch and draw the center circle along with two matching inner and outer circle pairs spaced equally on both sides of the origin.
+  <img width="1085" height="711" alt="Screenshot 2026-12-03 224030" src="https://github.com/user-attachments/assets/3904d221-0c23-43e0-8bfb-d7ab9ee8c94e" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+2. Connect the outer circles and the center circle with lines using Tangent constraints and Trim away unwanted lines to form the outer base profile.
+  <img width="935" height="635" alt="Screenshot 2026-12-03 224056" src="https://github.com/user-attachments/assets/82ad7b7a-b159-4ed8-878c-cd088120585e" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3. Click Finish Sketch and Extrude the base shape upward into a flat 3D plate.
+  <img width="845" height="618" alt="Screenshot 2026-12-03 224131" src="https://github.com/user-attachments/assets/b6f62f70-7d91-493e-ae37-254ce4e831e9" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+4. Select the top face of the base, draw a circle centered over the main hub area, and Extrude it upward to form a large tall cylinder.
+  <img width="437" height="302" alt="Screenshot 2026-12-03 224154" src="https://github.com/user-attachments/assets/e94f33ed-bbf3-460c-ace5-4d4509b699d7" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+5. Sketch concentric circles on the top face of the cylinder and Extrude them downward to create a stepped hole/recess.
+6. Pick a side plane on the cylinder, draw a small circle, and Extrude it inward to form a side hole cutting into the bore.
+  <img width="448" height="407" alt="Screenshot 2026-12-03 224212" src="https://github.com/user-attachments/assets/f1b826ab-b6ac-4b7d-b8e8-539474ce0b3e" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
-
-8.Use revolve option to convert 2D to 3D.
-
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
 
 ## OUTPUT:
+<img width="852" height="711" alt="image" src="https://github.com/user-attachments/assets/956dff0f-4cc6-471d-8226-3f07464823f3" />
+
+<img width="1095" height="767" alt="image" src="https://github.com/user-attachments/assets/93e54a9e-98d1-45ab-ba50-266e37d0ddee" />
+
 
 ## RESULT:
-
 Thus, the cut section for solid model is created.
 
